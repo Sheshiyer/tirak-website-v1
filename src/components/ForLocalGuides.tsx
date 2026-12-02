@@ -77,9 +77,9 @@ const ForLocalGuides = () => {
                 size="lg" 
                 className="group bg-gradient-to-r from-primary to-secondary hover:from-primary/90 hover:to-secondary/90 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-2xl font-semibold text-base sm:text-lg shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 will-change-transform hardware-accelerated"
               >
-                <Link to="/apply" aria-label="Apply as a local guide">
+                <Link to="/apply" aria-label="Apply to be a guide">
                 <TrendingUp className="w-5 h-5 sm:w-6 sm:h-6 mr-2 group-hover:rotate-12 transition-transform duration-300" />
-                Apply as a Local Guide
+                Apply to be a guide
                 </Link>
               </Button>
             </div>
@@ -180,7 +180,7 @@ const ForLocalGuides = () => {
             size="lg" 
             className="w-full bg-gradient-to-r from-primary to-secondary hover:from-primary/90 hover:to-secondary/90 text-white rounded-xl font-semibold"
           >
-            <Link to="/apply"><TrendingUp className="w-5 h-5 mr-2" aria-hidden="true" />Apply as a Guide</Link>
+            <Link to="/apply"><TrendingUp className="w-5 h-5 mr-2" aria-hidden="true" />Apply to be a guide</Link>
           </Button>
         </div>
       </div>

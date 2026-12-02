@@ -133,7 +133,7 @@ const StreamlinedHero = () => {
               {/* Quick Signup Form - Mobile Optimized */}
               <div className="flex flex-wrap justify-center lg:justify-start gap-3">
                 <Link to="/download" className="btn-primary inline-flex items-center justify-center px-6 py-3 focus-ring">Get Tirak</Link>
-                <Link to="/apply" className="inline-flex items-center justify-center px-6 py-3 rounded-full border border-white/20 hover:bg-white/10 focus-ring">Apply as a Guide</Link>
+                <Link to="/apply" className="inline-flex items-center justify-center px-6 py-3 rounded-full border border-white/20 hover:bg-white/10 focus-ring">Apply to be a guide</Link>
               </div>
               <InterestSignup source="hero_quick_signup" />
 
