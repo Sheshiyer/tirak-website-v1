@@ -25,7 +25,7 @@ const Footer = () => {
             </div>
             <p className="text-contrast-secondary text-sm leading-relaxed max-w-md">
               Explore local connections and travel ideas in Thailand. Discover experiences,
-              explore hidden gems, and check the Tirak app for guide and service availability.
+              explore hidden gems, and check the Tirak app for guide and experience availability.
             </p>
             <div className="flex space-x-4 mt-6">
               {/* Social Media Links */}
