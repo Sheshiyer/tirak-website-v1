@@ -41,7 +41,7 @@ export default function Download() {
           <section className="mt-8 border-t border-white/10 pt-6" aria-labelledby="download-help-heading">
             <h2 id="download-help-heading" className="text-xl font-semibold">Need help getting started?</h2>
             <p className="text-text-secondary mt-3">If a store link is unavailable for your device or region, <Link className="underline focus-ring" to="/contact">contact the Tirak team</Link>. Include your device type and region; never send your password.</p>
-            <p className="text-text-secondary mt-3">Want to offer local experiences? <Link className="underline focus-ring" to="/apply">Apply as a guide</Link>.</p>
+            <p className="text-text-secondary mt-3">Want to offer local experiences? <Link className="underline focus-ring" to="/apply">Apply to be a guide</Link>.</p>
           </section>
         </div>
       </div>

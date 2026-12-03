@@ -126,7 +126,7 @@ const TirakLanding = () => {
               <span className="gradient-text ml-2 block sm:inline">By Locals</span>
             </h2>
             <p className="text-base sm:text-lg md:text-xl text-contrast-secondary font-inter max-w-2xl mx-auto">
-              Apply as an individual guide to share your local knowledge. Your profile and services are reviewed before publication.
+              Apply as an individual guide to share your local knowledge. Your guide profile and experiences are reviewed before publication.
             </p>
           </div>
         </div>

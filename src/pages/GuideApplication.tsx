@@ -101,7 +101,7 @@ export function getApplicationReviewContent(status?: string): StatusCardContent 
     return { label: 'Rejected', detail: 'Application not approved at this time.' };
   }
   if (normalized === 'pending') {
-    return { label: 'Pending Review', detail: 'Pending manual admin review.' };
+    return { label: 'Application pending review', detail: 'The Tirak team is reviewing your guide application.' };
   }
   if (!normalized) {
     return {
@@ -219,31 +219,31 @@ export function getPublicationStatusContent(publicationStatus?: string): StatusC
   if (normalized === 'awaiting_approval') {
     return {
       label: 'Awaiting Approval',
-      detail: 'Services are waiting for approval before they can be activated.',
+      detail: 'Your experience is waiting for application approval.',
     };
   }
   if (normalized === 'blocked') {
     return {
       label: 'Blocked',
-      detail: 'Publication is blocked until account, profile, or service issues are resolved.',
+      detail: 'Check account activation, guide verification, and the experience details.',
     };
   }
   if (normalized === 'draft' || normalized === 'inactive') {
     return {
       label: 'Draft',
-      detail: 'Services are saved as drafts. The owner activates them after verification.',
+      detail: 'Finish the experience in the Tirak app to publish it.',
     };
   }
   if (normalized === 'active') {
     return {
-      label: 'Active',
-      detail: 'At least one service is active and available to travelers.',
+      label: 'Published',
+      detail: 'At least one experience is visible to travelers.',
     };
   }
   if (!normalized) {
     return {
       label: 'Unknown',
-      detail: 'Publication status is unavailable. No service should be assumed active.',
+      detail: 'We couldn’t confirm whether your experience is published.',
     };
   }
 
@@ -818,8 +818,8 @@ export default function GuideApplication() {
   return (
     <div className="min-h-screen pt-32 bg-background text-foreground">
       <SEO
-        title="Apply as a Local Guide — Tirak"
-        description="Apply to become a Tirak local guide. Submit your experience profile, draft services, and availability for review."
+        title="Apply to be a guide — Tirak"
+        description="Apply to be a guide on Tirak. Submit your guide profile, experience and availability for review."
         canonical="https://www.tirak.app/apply"
         noindex={step === 'receipt'}
       />
@@ -829,10 +829,10 @@ export default function GuideApplication() {
           <div className="space-y-8">
             <div className="space-y-3">
               <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-contrast">
-                Become a Tirak Guide
+                Apply to be a guide
               </h1>
               <p className="text-contrast-secondary text-base sm:text-lg">
-                Apply as an individual local guide. After approval, activate your account and complete profile verification before publishing your services. The current guide trial lasts 30 days. Payments are not available yet.
+                Apply as an individual guide. After approval, activate your guide account. Complete experiences can appear in discovery once your guide profile is verified. The current guide trial lasts 30 days. Payments are not available yet.
               </p>
             </div>
 
@@ -1023,14 +1023,14 @@ export default function GuideApplication() {
               {/* Draft Service */}
               <div className="space-y-4">
                 <h2 className="text-xl font-semibold text-contrast border-b border-border pb-2">
-                  3. Draft Service Offering (Inactive)
+                  3. Experience draft
                 </h2>
                 <p className="text-xs text-contrast-secondary">
-                  Save your service as a draft. After account activation and profile verification, you can publish it from the app.
+                  Describe the experience travelers can book. Complete experiences can appear in discovery after your account is active and your guide profile is verified.
                 </p>
                 <div className="space-y-3">
                   <div className="space-y-1.5">
-                    <Label htmlFor="serviceTitle">Service Title *</Label>
+                    <Label htmlFor="serviceTitle">Experience name *</Label>
                     <Input
                       id="serviceTitle"
                       value={serviceTitle}
@@ -1141,7 +1141,7 @@ export default function GuideApplication() {
               <div className="pt-4">
                 <div className="space-y-3">
                   <Button type="submit" size="lg" className="w-full">
-                    Submit Guide Application
+                    Submit guide application
                   </Button>
                   {attemptRecovery.state !== 'none' && (
                     <p className="text-xs text-contrast-secondary">

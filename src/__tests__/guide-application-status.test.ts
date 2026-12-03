@@ -31,25 +31,25 @@ describe('GuideApplication status helpers', () => {
     expect(content.detail).not.toContain('contact Tirak for help with account access');
   });
 
-  it('missing publication data never claims services are active', () => {
+  it('unknown publication does not claim an experience is live', () => {
     const content = getPublicationStatusContent(undefined);
 
     expect(content.label).toBe('Unknown');
-    expect(content.detail).toContain('No service should be assumed active');
+    expect(content.detail).toContain('couldn’t confirm whether your experience is published');
     expect(content.detail.toLowerCase()).not.toContain('services are active');
   });
 
-  it('active publication states that actual services are active', () => {
+  it('active publication uses the published experience label', () => {
     const content = getPublicationStatusContent('active');
 
-    expect(content.label).toBe('Active');
-    expect(content.detail).toContain('service is active');
+    expect(content.label).toBe('Published');
+    expect(content.detail).toContain('experience is visible to travelers');
   });
 
-  it('draft publication states owner activation follows verification', () => {
+  it('draft publication directs the guide to finish the experience', () => {
     const content = getPublicationStatusContent('draft');
 
     expect(content.label).toBe('Draft');
-    expect(content.detail).toContain('owner activates them after verification');
+    expect(content.detail).toContain('Finish the experience in the Tirak app');
   });
 });
